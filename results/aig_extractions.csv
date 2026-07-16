@@ -1,0 +1,26 @@
+variable,type,observation,ground_truth,extracted,value_match,page,text_found_in_document,source_text
+gi_ratios_2019,numeric,Loss ratio,65.2,65.2,True,75,True,Loss ratio(b) 65.2 75.7 83.2 (10.5) (7.5)
+gi_ratios_2019,numeric,Acquisition ratio,21.8,21.8,True,75,True,Acquisition ratio 21.8 21.7 19.8 0.1 1.9
+gi_ratios_2019,numeric,General operating expense ratio,12.6,12.6,True,75,True,General operating expense ratio 12.6 14.0 14.3 (1.4) (0.3)
+gi_ratios_2019,numeric,Expense ratio,34.4,34.4,True,75,True,Expense ratio 34.4 35.7 34.1 (1.3) 1.6
+gi_ratios_2019,numeric,Combined ratio,99.6,99.6,True,75,True,Combined ratio(b) 99.6 111.4 117.3 (11.8) (5.9)
+gi_ratios_2018,numeric,Loss ratio,75.7,75.7,True,75,True,Loss ratio(b) 65.2 75.7 83.2 (10.5) (7.5)
+gi_ratios_2018,numeric,Acquisition ratio,21.7,21.7,True,75,True,Acquisition ratio 21.8 21.7 19.8 0.1 1.9
+gi_ratios_2018,numeric,General operating expense ratio,14.0,14.0,True,75,True,General operating expense ratio 12.6 14.0 14.3 (1.4) (0.3)
+gi_ratios_2018,numeric,Expense ratio,35.7,35.7,True,75,True,Expense ratio 34.4 35.7 34.1 (1.3) 1.6
+gi_ratios_2018,numeric,Combined ratio,111.4,111.4,True,75,True,Combined ratio(b) 99.6 111.4 117.3 (11.8) (5.9)
+property_counts,numeric,U.S. offices,167,167,True,35,True,We operate from approximately 167 offices in the United States
+property_counts,numeric,foreign offices,342,342,True,35,True,approximately 342 offices in approximately 54 foreign countries
+property_counts,numeric,foreign countries,54,54,True,35,True,approximately 342 offices in approximately 54 foreign countries
+property_counts,numeric,owned U.S. office buildings,14,14,True,35,True,We own 14 office buildings in the United States.
+property_counts,numeric,foreign countries with owned offices,12,12,True,35,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela."
+operating_segments,categorical,North America,North America,North America,True,189,True,"North America - consists of insurance businesses in the United States, Canada and Bermuda."
+operating_segments,categorical,International,International,International,True,189,True,"International - consists of regional insurance businesses in Japan, the United Kingdom, Europe, Asia Pacific, Latin America and Caribbean, Middle East and Africa, and China."
+operating_segments,categorical,Individual Retirement,Individual Retirement,Individual Retirement,True,189,True,"Individual Retirement - consists of fixed annuities, fixed index annuities, variable annuities and retail mutual funds."
+operating_segments,categorical,Group Retirement,Group Retirement,Group Retirement,True,189,True,"Group Retirement - consists of group mutual funds, group annuities, individual annuity and investment products, and financial planning and advisory services."
+operating_segments,categorical,Life Insurance,Life Insurance,Life Insurance,True,189,True,Life Insurance - primary products in the U.S. include term life and universal life insurance.
+owned_office_countries,categorical,Bermuda,Bermuda,Bermuda,True,35,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela."
+owned_office_countries,categorical,Ecuador,Ecuador,Ecuador,True,35,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela."
+owned_office_countries,categorical,Japan,Japan,Japan,True,35,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela."
+owned_office_countries,categorical,Mexico,Mexico,Mexico,True,35,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela."
+owned_office_countries,categorical,the UK,the UK,the UK,True,35,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela."

@@ -1,0 +1,15 @@
+variable,method,gold_section,top1_section,gold_rank,hit_at_5,reciprocal_rank
+gi_ratios_fy2019,embeddings,section_7,section_7,1,True,1.0
+property_counts,embeddings,section_2,section_2,1,True,1.0
+operating_segments,embeddings,section_7,section_8,2,True,0.5
+owned_office_countries,embeddings,section_2,section_8,2,True,0.5
+key_dates,embeddings,section_5,section_7,4,True,0.25
+total_revenues,embeddings,section_8,section_8,1,True,1.0
+industry,embeddings,section_1,section_1A,9,False,0.111
+gi_ratios_fy2019,tfidf,section_7,section_7,1,True,1.0
+property_counts,tfidf,section_2,section_2,1,True,1.0
+operating_segments,tfidf,section_7,section_8,2,True,0.5
+owned_office_countries,tfidf,section_2,section_2,1,True,1.0
+key_dates,tfidf,section_5,section_8,3,True,0.333
+total_revenues,tfidf,section_8,section_8,1,True,1.0
+industry,tfidf,section_1,section_1A,3,True,0.333

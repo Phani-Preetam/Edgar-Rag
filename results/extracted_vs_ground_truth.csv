@@ -1,0 +1,28 @@
+variable,type,section,observation_key,ground_truth,extracted,unit,match,grounded,source_quote,engine
+gi_ratios_fy2019,numeric,section_7,Loss ratio,65.2,65.2,percent,True,True,The decrease in the loss ratio reflected: significantly lower catastrophe losses; and lower unfavorable prior year loss reserve development.,Qwen/Qwen2.5-1.5B-Instruct
+gi_ratios_fy2019,numeric,section_7,Acquisition ratio,21.8,21.8,percent,True,False,"The increase in the acquisition ratio reflected a higher acquisition ratio primarily due to changes in portfolio mix, higher insurance taxes, licenses and fees, and changes in the 2018 reinsurance programs.",Qwen/Qwen2.5-1.5B-Instruct
+gi_ratios_fy2019,numeric,section_7,General operating expense ratio,12.6,12.6,percent,True,True,"The increase in the expense ratio reflected a higher acquisition ratio primarily due to changes in portfolio mix, higher insurance taxes, licenses and fees, and changes in the 2018 reinsurance programs.",Qwen/Qwen2.5-1.5B-Instruct
+gi_ratios_fy2019,numeric,section_7,Expense ratio,34.4,34.4,percent,True,True,"The increase in the expense ratio reflected a higher acquisition ratio primarily due to changes in portfolio mix, higher insurance taxes, licenses and fees, and changes in the 2018 reinsurance programs.",Qwen/Qwen2.5-1.5B-Instruct
+gi_ratios_fy2019,numeric,section_7,Combined ratio,99.6,99.6,percent,True,True,The decrease in the combined ratio reflected a decrease in the loss ratio partially offset by an increase in the expense ratio.,Qwen/Qwen2.5-1.5B-Instruct
+property_counts,numeric,section_2,U.S. offices,167,167,count,True,False,,Qwen/Qwen2.5-1.5B-Instruct
+property_counts,numeric,section_2,foreign offices,342,342,count,True,False,,Qwen/Qwen2.5-1.5B-Instruct
+property_counts,numeric,section_2,foreign countries,54,54,count,True,False,,Qwen/Qwen2.5-1.5B-Instruct
+property_counts,numeric,section_2,owned U.S. office buildings,14,14,count,True,False,,Qwen/Qwen2.5-1.5B-Instruct
+property_counts,numeric,section_2,foreign countries with owned offices,12,12,count,True,False,,Qwen/Qwen2.5-1.5B-Instruct
+operating_segments,categorical,section_7,North America,North America,North America,,True,True,General Insurance consists of two operating segments: North America and International.,Qwen/Qwen2.5-1.5B-Instruct
+operating_segments,categorical,section_7,International,International,International,,True,True,General Insurance consists of two operating segments: North America and International.,Qwen/Qwen2.5-1.5B-Instruct
+operating_segments,categorical,section_7,Individual Retirement,Individual Retirement,Individual Retirement,,True,True,Life and Retirement business is presented as four operating segments:,Qwen/Qwen2.5-1.5B-Instruct
+operating_segments,categorical,section_7,Group Retirement,Group Retirement,Group Retirement,,True,True,Life and Retirement business is presented as four operating segments:,Qwen/Qwen2.5-1.5B-Instruct
+operating_segments,categorical,section_7,Life Insurance,Life Insurance,Life Insurance,,True,True,Life and Retirement business is presented as four operating segments:,Qwen/Qwen2.5-1.5B-Instruct
+owned_office_countries,categorical,section_2,Bermuda,Bermuda,Bermuda,,True,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela.",Qwen/Qwen2.5-1.5B-Instruct
+owned_office_countries,categorical,section_2,Ecuador,Ecuador,Ecuador,,True,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela.",Qwen/Qwen2.5-1.5B-Instruct
+owned_office_countries,categorical,section_2,Japan,Japan,Japan,,True,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela.",Qwen/Qwen2.5-1.5B-Instruct
+owned_office_countries,categorical,section_2,Mexico,Mexico,Mexico,,True,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela.",Qwen/Qwen2.5-1.5B-Instruct
+owned_office_countries,categorical,section_2,the UK,the UK,UK,,True,True,"Our General Insurance companies own offices in 12 foreign countries and jurisdictions including Bermuda, Ecuador, Japan, Mexico, the UK and Venezuela.",Qwen/Qwen2.5-1.5B-Instruct
+key_dates,categorical,section_5,"December 31, 2019","December 31, 2019","December 31, 2019",,True,False,,fallback
+key_dates,categorical,section_5,"February 10, 2020","February 10, 2020","February 10, 2020",,True,False,,fallback
+key_dates,categorical,section_5,"February 13, 2019","February 13, 2019","February 13, 2019",,True,False,,fallback
+key_dates,categorical,section_5,"February 12, 2020","February 12, 2020","February 12, 2020",,True,False,,fallback
+key_dates,categorical,section_5,"January 1, 2020","January 1, 2020","January 1, 2020",,True,False,,fallback
+total_revenues,numeric,section_8,FY2019 total revenues,49746,"1,311",USD millions,False,True,"Total other comprehensive income (loss), net of income tax expense (benefit) $ $ 5,689 $ $ (36) $ (3) $ 6,415",Qwen/Qwen2.5-1.5B-Instruct
+industry,categorical,section_1,primary industry,Insurance,Insurance,,True,True,"Our businesses are heavily regulated and changes in laws and regulations may affect our operations, increase our insurance subsidiary capital requirements or reduce our profitability.",Qwen/Qwen2.5-1.5B-Instruct

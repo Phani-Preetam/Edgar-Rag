@@ -1,0 +1,169 @@
+{
+  "extraction": {
+    "overall_accuracy": 0.963,
+    "grounded_rate": 0.593,
+    "n": 27,
+    "by_type": {
+      "categorical": 1.0,
+      "numeric": 0.909
+    },
+    "per_variable": {
+      "gi_ratios_fy2019": {
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "industry": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "key_dates": {
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "operating_segments": {
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "owned_office_countries": {
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "property_counts": {
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "total_revenues": {
+        "n": 1,
+        "accuracy": 0.0
+      }
+    }
+  },
+  "retrieval": [
+    {
+      "variable": "gi_ratios_fy2019",
+      "method": "embeddings",
+      "gold_section": "section_7",
+      "top1_section": "section_7",
+      "gold_rank": 1,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "variable": "property_counts",
+      "method": "embeddings",
+      "gold_section": "section_2",
+      "top1_section": "section_2",
+      "gold_rank": 1,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "variable": "operating_segments",
+      "method": "embeddings",
+      "gold_section": "section_7",
+      "top1_section": "section_8",
+      "gold_rank": 2,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "variable": "owned_office_countries",
+      "method": "embeddings",
+      "gold_section": "section_2",
+      "top1_section": "section_8",
+      "gold_rank": 2,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "variable": "key_dates",
+      "method": "embeddings",
+      "gold_section": "section_5",
+      "top1_section": "section_7",
+      "gold_rank": 4,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "variable": "total_revenues",
+      "method": "embeddings",
+      "gold_section": "section_8",
+      "top1_section": "section_8",
+      "gold_rank": 1,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "variable": "industry",
+      "method": "embeddings",
+      "gold_section": "section_1",
+      "top1_section": "section_1A",
+      "gold_rank": 9,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.111
+    },
+    {
+      "variable": "gi_ratios_fy2019",
+      "method": "tfidf",
+      "gold_section": "section_7",
+      "top1_section": "section_7",
+      "gold_rank": 1,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "variable": "property_counts",
+      "method": "tfidf",
+      "gold_section": "section_2",
+      "top1_section": "section_2",
+      "gold_rank": 1,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "variable": "operating_segments",
+      "method": "tfidf",
+      "gold_section": "section_7",
+      "top1_section": "section_8",
+      "gold_rank": 2,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "variable": "owned_office_countries",
+      "method": "tfidf",
+      "gold_section": "section_2",
+      "top1_section": "section_2",
+      "gold_rank": 1,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "variable": "key_dates",
+      "method": "tfidf",
+      "gold_section": "section_5",
+      "top1_section": "section_8",
+      "gold_rank": 3,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.333
+    },
+    {
+      "variable": "total_revenues",
+      "method": "tfidf",
+      "gold_section": "section_8",
+      "top1_section": "section_8",
+      "gold_rank": 1,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "variable": "industry",
+      "method": "tfidf",
+      "gold_section": "section_1",
+      "top1_section": "section_1A",
+      "gold_rank": 3,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.333
+    }
+  ]
+}
